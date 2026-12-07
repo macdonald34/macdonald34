@@ -1,10 +1,12 @@
- # 👋 Hey, I'm Macdonald Muhavi
+👋 Hey, I'm Macdonald Muhavi
 
-### 🎨 Graphic Designer • 💻 Software Developer • 🚀 Creative Technologist
+🎨 Graphic Designer | 💻 Software Developer | 🚀 Creative Technologist
 
-I’m a **Graphic Designer and Software Developer** based in Nairobi, Kenya, passionate about turning ideas into **beautiful designs, intuitive digital experiences, and functional web applications**.
+I'm a Graphic Designer and Junior Software Developer** based in Nairobi, Kenya, passionate about combining creativity and technology to build meaningful visual identities, engaging digital experiences, and functional web applications.
 
-I enjoy working at the intersection of **design and technology** — from creating visual identities and digital experiences to building responsive web applications.
+With one year of graphic design experience and a background in software development, I bring together visual creativity, problem-solving, and technical thinking to transform ideas into practical digital solutions.
+
+I enjoy working across design and development — from crafting brand identities and digital graphics to developing responsive, user-focused web applications.
 
 <p align="center">
   <a href="https://github.com/macdonald34">
@@ -16,7 +18,7 @@ I enjoy working at the intersection of **design and technology** — from creati
   <a href="https://www.behance.net/macdonaldmuhavi">
     <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
   </a>
-  <a href="https://macdonald34.github.io/Portfolio">
+  <a href="https://portfoliodesign56.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
 </p>
@@ -25,66 +27,76 @@ I enjoy working at the intersection of **design and technology** — from creati
 
 ## ✦ About Me
 
-* 🎨 I create **visual identities, branding, social media designs, and digital graphics**
-* 💻 I build **responsive and user-focused web applications**
-* 🌱 Currently improving my skills in **Frontend Development & Modern Web Technologies**
-* 🔭 Exploring the intersection of **Design × Development × AI**
-* 🤝 Open to collaborating on **web, design, and creative technology projects**
-* 📍 Nairobi, Kenya
-* ⚡ I believe great digital products need both **good design and good technology**
+- 🎨 Experienced in creating **brand identities, logo designs, marketing materials, and digital graphics**.
+- 💻 Interested in building **responsive websites and functional web applications**.
+- 🌱 Continuously developing my skills in frontend development and modern web technologies.
+- 🔭 Exploring the intersection of **Design, Development, and Artificial Intelligence**.
+- 🧠 Passionate about creative problem-solving and building user-focused digital solutions.
+- 🤝 Open to freelance opportunities, employment, and collaborations.
+- 📍 Nairobi, Kenya.
 
 ---
 
-## 🛠️ Tech & Creative Stack
+## 🛠️ Skills & Technologies
 
-### 💻 Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,python,flask,mysql,git,github" />
-</p>
-
-### 🎨 Design
+### 💻 Software Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=figma,ps,ai" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,flask,mysql,git,github" />
 </p>
 
-**Also experienced with:**
-`Tailwind CSS` • `REST APIs` • `SQL` • `Responsive Design` • `Git/GitHub` • `UI Design` • `Brand Identity`
+**Additional Technologies:**
+
+`Tailwind CSS` · `REST API Integration` · `SQL` · `Responsive Web Design` · `React Router` · `Flask-SQLAlchemy`
+
+### 🎨 Graphic Design & Creative Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai" />
+</p>
+
+**Design Software:**
+
+`Adobe Photoshop` · `Adobe Illustrator` · `Adobe InDesign` · `CorelDRAW` · `Figma`
+
+**Creative Specializations:**
+
+- Brand Identity & Logo Design
+- Visual Communication
+- Marketing & Advertising Design
+- Social Media Graphics
+- Print & Digital Design
+- UI Design
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Selected Projects
 
 ### 🛒 Farmart
+**React · Flask · MySQL · REST APIs**
 
-**React • Flask • MySQL • APIs**
+A marketplace platform designed to connect farmers and customers. Features include product browsing, user authentication, shopping cart functionality, and dedicated dashboards.
 
-A marketplace platform designed to connect farmers and customers, featuring product browsing, authentication, cart functionality, and dedicated dashboards.
+### 🚗 Car Rental Platform
+**React · JavaScript · CSS**
 
-### 🚗 Car Rentals
-
-**React • JavaScript • CSS**
-
-A responsive car rental platform with vehicle browsing, detailed car pages, and booking functionality.
+A responsive car rental application featuring vehicle browsing, individual vehicle details, and booking functionality.
 
 ### 🏠 Real Estate Platform
+**React · JavaScript · CSS**
 
-**React • JavaScript • CSS**
+A modern property platform designed to simplify property discovery, property details, and communication between clients and real estate agents.
 
-A modern real estate interface for browsing properties, viewing property details, and connecting with agents.
+### 💰 Cryptocurrency Dashboard
+**React · JavaScript · APIs**
 
-### 💰 Crypto Dashboard
+A cryptocurrency dashboard inspired by modern financial platforms, featuring market information, search functionality, and cryptocurrency data integration.
 
-**React • APIs • JavaScript**
-
-A cryptocurrency dashboard inspired by modern crypto platforms, featuring live market data, search functionality, and exchange information.
-
-> 🚀 More projects and experiments are available on my GitHub.
+> Explore my GitHub repositories for more development work and experiments.
 
 ---
 
-## 📊 GitHub
+## 📊 GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=macdonald34&show_icons=true&hide_border=true&rank_icon=github" height="170" />
@@ -93,47 +105,40 @@ A cryptocurrency dashboard inspired by modern crypto platforms, featuring live m
 
 ---
 
-## 🎯 What I'm Currently Working On
+## 🎯 What I'm Currently Focused On
 
-```text
-🎨 Graphic Design
-████████████████████░ 90%
-
-💻 Frontend Development
-█████████████████░░░ 85%
-
-⚛️ React / Next.js
-███████████████░░░░░ 75%
-
-🐍 Python / Flask
-██████████████░░░░░░ 70%
-
-🤖 AI & Emerging Technologies
-███████████░░░░░░░░░ 55%
-```
+- 🎨 Developing more comprehensive brand identity systems.
+- 💻 Improving my frontend development and React skills.
+- ⚛️ Exploring modern web development with Next.js.
+- 🐍 Strengthening my Python and Flask development skills.
+- 🤖 Exploring AI integration and emerging technologies.
+- 🚀 Building practical solutions that combine design and technology.
 
 ---
 
-## 🤝 Let's Create Something
+## 🤝 Let's Work Together
 
-Have an idea, project, collaboration, or opportunity?
+I'm open to opportunities in **Graphic Design, Junior Software Development, Freelance Projects, and Creative Technology**.
 
-I'm always interested in working on **creative digital products, websites, branding projects, and innovative technology solutions.**
+Whether you need a brand identity, compelling visual designs, a responsive website, or a functional digital solution, I'd love to collaborate.
 
 ### 📬 Get in Touch
 
-📧 **Email:** [macdonaldmuhavi98@gmail.com](mailto:macdonaldmuhavi98@gmail.com)
-💬 **WhatsApp:** +254 740 940 735
-💼 **LinkedIn:** [Macdonald Muhavi](https://www.linkedin.com/in/macdonald-muhavi-90178928b)
-🎨 **Behance:** [macdonaldmuhavi](https://www.behance.net/macdonaldmuhavi)
-🌐 **Portfolio:** [macdonald34.github.io/Portfolio](https://macdonald34.github.io/Portfolio)
+- 📧 **Email:** macdonaldmuhavi98@gmail.com
+- 💬 **WhatsApp:** +254 740 940 735
+- 💼 **LinkedIn:** [Macdonald Muhavi](https://www.linkedin.com/in/macdonald-muhavi-90178928b)
+- 🎨 **Behance:** [macdonaldmuhavi](https://www.behance.net/macdonaldmuhavi)
+- 🌐 **Portfolio:** [portfoliodesign56.vercel.app](https://portfoliodesign56.vercel.app/)
+- 💻 **GitHub:** [macdonald34](https://github.com/macdonald34)
 
 ---
 
 <p align="center">
 
-### ✨ Design. Build. Create. Repeat.
+### ✨ Design. Develop. Innovate.
 
-**Thanks for stopping by 👋**
+**Turning creative ideas into meaningful digital experiences.**
+
+Thanks for visiting my profile! 👋
 
 </p>
