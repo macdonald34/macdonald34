@@ -2,7 +2,7 @@
 
 🎨 Graphic Designer | 💻 Software Developer | 🚀 Creative Technologist
 
-I'm a Graphic Designer and Junior Software Developer** based in Nairobi, Kenya, passionate about combining creativity and technology to build meaningful visual identities, engaging digital experiences, and functional web applications.
+I'm a Graphic Designer and Software Developer based in Nairobi, Kenya, passionate about combining creativity and technology to build meaningful visual identities, engaging digital experiences, and functional web applications.
 
 With one year of graphic design experience and a background in software development, I bring together visual creativity, problem-solving, and technical thinking to transform ideas into practical digital solutions.
 
